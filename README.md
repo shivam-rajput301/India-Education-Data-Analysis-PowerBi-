@@ -35,5 +35,5 @@ The dataset includes:
 - Trend analysis of student enrollment over academic years
 - Clean and visually appealing dashboard design
 
-## Screeshot
-https://raw.githubusercontent.com/shivam-rajput301/India-Education-Data-Analysis-PowerBi-/main/overview.png
+### 🔹 Overview Dashboard
+![Overview](https://raw.githubusercontent.com/shivam-rajput301/India-Education-Data-Analysis-PowerBi-/main/overview.png)
