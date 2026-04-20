@@ -34,3 +34,6 @@ The dataset includes:
 - Pupil-teacher ratio analysis across school types
 - Trend analysis of student enrollment over academic years
 - Clean and visually appealing dashboard design
+
+## Screeshot
+https://raw.githubusercontent.com/shivam-rajput301/India-Education-Data-Analysis-PowerBi-/main/overview.png
